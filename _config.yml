@@ -1,4 +1,4 @@
-title: Genius Sheets
+title: GeniusSheets
 description: "Custom Excel and Google Sheets reporting for multi-entity finance teams: every QuickBooks and Xero entity, one workbook, always current."
 url: "https://geniussheets.us"
 baseurl: ""
@@ -21,7 +21,7 @@ posthog_host: "https://us.i.posthog.com"
 formspree_id: "mnjweoyr"
 
 # jekyll-seo-tag defaults
-author: Genius Sheets
+author: GeniusSheets
 logo: /assets/images/logos/logo-nav.png
 # Default social-share image. jekyll-seo-tag reads image per-page (front matter),
 # not from here, so each page sets its own `image:`; keep this as the canonical default.
@@ -30,7 +30,7 @@ twitter:
   username: geniussheetsdev
   card: summary_large_image
 social:
-  name: Genius Sheets
+  name: GeniusSheets
   links:
     - https://www.linkedin.com/company/geniussheets
     - https://x.com/geniussheetsdev

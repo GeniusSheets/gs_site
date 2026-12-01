@@ -1,6 +1,6 @@
 # What's New
 
-A high-level timeline of recent Genius Sheets releases across the web dashboard, Excel add-in, and Google Sheets add-in. Dates reflect when features shipped to production.
+A high-level timeline of recent GeniusSheets releases across the web dashboard, Excel add-in, and Google Sheets add-in. Dates reflect when features shipped to production.
 
 <!-- footer
 Missing something or want detail on a specific release? Email info@geniussheets.us.
@@ -13,7 +13,7 @@ Missing something or want detail on a specific release? Email info@geniussheets.
 #### Xero in Excel, open to every account
 Platforms: Web dashboard, Excel
 
-Every Genius Sheets account can now connect Xero organisations from the dashboard, with no request needed. The first sync usually finishes in under 10 minutes, and the dashboard shows its progress. In Excel, GS.IS and GS.BS formulas work for Xero, and so do the Profit and Loss, Balance Sheet, Trial Balance, General Ledger, aged receivables and payables, and unpaid bills reports. Profit and Loss and Balance Sheet reports can be pulled by month. When a formula can't be answered for Xero, it now shows #N/A with the reason, instead of a 0 that looks real: the data is still syncing, or the formula isn't supported for Xero yet. Cash flow, budgets and formula filters such as class or location aren't supported for Xero yet, and Xero data refreshes every 6 hours. [How it works](https://app.geniussheets.com/faq#xero).
+Every GeniusSheets account can now connect Xero organisations from the dashboard, with no request needed. The first sync usually finishes in under 10 minutes, and the dashboard shows its progress. In Excel, GS.IS and GS.BS formulas work for Xero, and so do the Profit and Loss, Balance Sheet, Trial Balance, General Ledger, aged receivables and payables, and unpaid bills reports. Profit and Loss and Balance Sheet reports can be pulled by month. When a formula can't be answered for Xero, it now shows #N/A with the reason, instead of a 0 that looks real: the data is still syncing, or the formula isn't supported for Xero yet. Cash flow, budgets and formula filters such as class or location aren't supported for Xero yet, and Xero data refreshes every 6 hours. [How it works](https://app.geniussheets.com/faq#xero).
 
 #### Portfolio briefing dashboard, streamlined navigation, and account settings
 Platforms: Web dashboard
@@ -28,24 +28,24 @@ The new Adjusted EBITDA add-on keeps reported and adjusted EBITDA up to date for
 #### Account activity, date presets, and clearer formula errors in Google Sheets
 Platforms: Google Sheets
 
-The Google Sheets add-in now has the Account Activity panel from Excel. A new Account Activity button on the main menu lists chart of accounts changes from QuickBooks, such as accounts added, renamed, moved, merged, or deactivated, for the selected company or for all of your companies. You can also show journal entries, bills, expenses, sales, and transfers, and a badge counts changes you haven't seen yet. Reports now have one-click date ranges (YTD, Last month, Last quarter, Last year, and This month) and open on year to date, through the end of the current month. A new calendar opens on the year first, so earlier periods are a few clicks away. When Genius Sheets formulas can't calculate, the sidebar now says why: you're signed out, your session expired, your plan doesn't include filters, a date in the formula isn't valid, or your accounting data couldn't be reached. Where signing in again fixes it, you can do that right from the message. How to try: [Account Activity](https://app.geniussheets.com/faq#account-activity), [date presets and formula errors](https://app.geniussheets.com/faq#date-presets).
+The Google Sheets add-in now has the Account Activity panel from Excel. A new Account Activity button on the main menu lists chart of accounts changes from QuickBooks, such as accounts added, renamed, moved, merged, or deactivated, for the selected company or for all of your companies. You can also show journal entries, bills, expenses, sales, and transfers, and a badge counts changes you haven't seen yet. Reports now have one-click date ranges (YTD, Last month, Last quarter, Last year, and This month) and open on year to date, through the end of the current month. A new calendar opens on the year first, so earlier periods are a few clicks away. When GeniusSheets formulas can't calculate, the sidebar now says why: you're signed out, your session expired, your plan doesn't include filters, a date in the formula isn't valid, or your accounting data couldn't be reached. Where signing in again fixes it, you can do that right from the message. How to try: [Account Activity](https://app.geniussheets.com/faq#account-activity), [date presets and formula errors](https://app.geniussheets.com/faq#date-presets).
 
 #### Full account names for journal entry imports
 Platforms: Excel
 
-Balance Sheet and Profit and Loss reports can now include each account's full QuickBooks name, ready to paste into a journal entry import. Turn on Full Account Names in the Reports pane, and the report gets a column with names in the format QuickBooks' import expects, such as "Investment:Capital Partners Partnership". Accounts with an account number get it in front, once: "5332 Insurance Expense:Homeowners Insurance". Companies that number some accounts and not others come out right, account by account. The rest of the report, including any Genius Sheets formulas, stays where it was. [How to try it](https://app.geniussheets.com/faq#full-account-names).
+Balance Sheet and Profit and Loss reports can now include each account's full QuickBooks name, ready to paste into a journal entry import. Turn on Full Account Names in the Reports pane, and the report gets a column with names in the format QuickBooks' import expects, such as "Investment:Capital Partners Partnership". Accounts with an account number get it in front, once: "5332 Insurance Expense:Homeowners Insurance". Companies that number some accounts and not others come out right, account by account. The rest of the report, including any GeniusSheets formulas, stays where it was. [How to try it](https://app.geniussheets.com/faq#full-account-names).
 
 ### October 2026
 
 #### Date presets and clearer formula errors in Excel
 Platforms: Excel
 
-Reports now have one-click date ranges: YTD, Last month, Last quarter, Last year, and This month. Reports now open on year to date, from January 1 through the end of the current month. When Genius Sheets formulas can't update, the add-in now says why: you're signed out, your session expired, your plan doesn't include filters, or your accounting data couldn't be reached. Where it helps, you can sign in again right from the message. [How to try it](https://app.geniussheets.com/faq#date-presets).
+Reports now have one-click date ranges: YTD, Last month, Last quarter, Last year, and This month. Reports now open on year to date, from January 1 through the end of the current month. When GeniusSheets formulas can't update, the add-in now says why: you're signed out, your session expired, your plan doesn't include filters, or your accounting data couldn't be reached. Where it helps, you can sign in again right from the message. [How to try it](https://app.geniussheets.com/faq#date-presets).
 
 #### Account activity: see chart of accounts changes as they happen
 Platforms: Web dashboard, Excel
 
-When someone adds, renames, moves, merges, or deactivates an account in QuickBooks, Genius Sheets now records it on the new Activity page. That makes it easy to see when a formula report needs a new row or an updated label. Each change shows the company, the account's full name, and what happened, such as "Renamed from Travel" or "Moved under Expenses:Office". The page opens on chart of accounts changes from the last 30 days. You can filter by company, date range, or type of change, and also show journal entries, bills, expenses, sales, and transfers. In Excel, a new Activity button lists the same changes for the selected company or for all of your companies, and a badge counts changes you haven't seen yet. Activity is recorded from QuickBooks starting this month. [How to try it](https://app.geniussheets.com/faq#account-activity).
+When someone adds, renames, moves, merges, or deactivates an account in QuickBooks, GeniusSheets now records it on the new Activity page. That makes it easy to see when a formula report needs a new row or an updated label. Each change shows the company, the account's full name, and what happened, such as "Renamed from Travel" or "Moved under Expenses:Office". The page opens on chart of accounts changes from the last 30 days. You can filter by company, date range, or type of change, and also show journal entries, bills, expenses, sales, and transfers. In Excel, a new Activity button lists the same changes for the selected company or for all of your companies, and a badge counts changes you haven't seen yet. Activity is recorded from QuickBooks starting this month. [How to try it](https://app.geniussheets.com/faq#account-activity).
 
 #### Full alerts for every plan
 Platforms: Web dashboard
@@ -57,7 +57,7 @@ Full alerts are now available on every plan for $5/month per connection, and Ale
 #### Alerts: daily checks on your books (beta)
 Platforms: Web dashboard
 
-Genius Sheets now checks each connected company's books every day and flags what needs attention on the new Alerts page. Basic alerts, included with every plan, cover a cash balance dropping below a floor, a bank account going overdrawn, a month closing at a net loss, and a QuickBooks or Xero connection that needs reconnecting. Pick a company to see its alerts, and turn individual alerts on or off for your team. [How to try it](https://app.geniussheets.com/faq#alerts).
+GeniusSheets now checks each connected company's books every day and flags what needs attention on the new Alerts page. Basic alerts, included with every plan, cover a cash balance dropping below a floor, a bank account going overdrawn, a month closing at a net loss, and a QuickBooks or Xero connection that needs reconnecting. Pick a company to see its alerts, and turn individual alerts on or off for your team. [How to try it](https://app.geniussheets.com/faq#alerts).
 
 #### Budget vs Actual report
 Platforms: Excel, Google Sheets
@@ -81,7 +81,7 @@ Ask questions about your finances in plain English and get instant answers, righ
 #### Spend by Vendor report
 Platforms: Excel, Google Sheets
 
-A new Spend by Vendor report totals what you paid each vendor over a period and pulls it straight into a worksheet. Use it to spot your largest payees at a glance or to break spending out by vendor alongside your other Genius Sheets reports. [How to try it](https://app.geniussheets.com/faq#vendor-reports).
+A new Spend by Vendor report totals what you paid each vendor over a period and pulls it straight into a worksheet. Use it to spot your largest payees at a glance or to break spending out by vendor alongside your other GeniusSheets reports. [How to try it](https://app.geniussheets.com/faq#vendor-reports).
 
 #### Searchable company selector
 Platforms: Excel, Google Sheets
@@ -118,7 +118,7 @@ Connect Xero organizations from the dashboard and pull Profit & Loss, Balance Sh
 #### Auto-refresh when you open a workbook
 Platforms: Excel
 
-Excel now refreshes all Genius Sheets formulas automatically when you open a workbook, so numbers are current without an extra click.
+Excel now refreshes all GeniusSheets formulas automatically when you open a workbook, so numbers are current without an extra click.
 
 ### April 2026
 
@@ -132,7 +132,7 @@ Companies that need re-authentication are flagged on the dashboard so you can re
 #### Refresh All across every worksheet
 Platforms: Excel, Google Sheets
 
-A new **Refresh All** button recalculates every Genius Sheets formula in the workbook, not just the active sheet. Use it when multiple tabs look stale after a sync or reconnect.
+A new **Refresh All** button recalculates every GeniusSheets formula in the workbook, not just the active sheet. Use it when multiple tabs look stale after a sync or reconnect.
 
 #### Better handling of Total column variants
 Platforms: Excel, Google Sheets
@@ -144,7 +144,7 @@ Reports that label the summary column as either "Total" or "Total for" are now r
 #### Product analytics and error monitoring
 Platforms: Web dashboard, Excel
 
-Anonymous usage and error telemetry help us spot regressions faster. No change to how you use Genius Sheets day to day.
+Anonymous usage and error telemetry help us spot regressions faster. No change to how you use GeniusSheets day to day.
 
 ## 2025
 

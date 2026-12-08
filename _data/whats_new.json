@@ -6,6 +6,20 @@
       "year": 2026,
       "months": [
         {
+          "month": "December 2026",
+          "id": "december-2026",
+          "items": [
+            {
+              "title": "1099 screen across company files",
+              "platforms": [
+                "Excel",
+                "Google Sheets"
+              ],
+              "body_html": "<p>The 1099 report is now a 1099 screen that checks several QuickBooks company files in one pull. Pick the files and the tax year. Each file is checked on its own, and nothing is added across files. Payments from a credit card account, or from an account you mark as a card, are flagged Likely 1099-K and left out of the reportable total. Inactive vendors are included, and the threshold follows the tax year ($2,000 for 2026 payments, $600 for 2025). Vendors not marked for 1099 tracking in QuickBooks are listed for review when their non-card payments reach the threshold. Results come in three sheets: one row per company file, every vendor with its status and the reasons it needs review, and every payment behind each total. If several of your files report 1099s under one EIN, an \"Also paid in\" column shows vendors that appear in other files. <a href=\"https://app.geniussheets.com/faq#vendor-reports\">How it works</a>. <a href=\"https://geniussheets.us/guides/quickbooks-1099-multiple-company-files/\">1099s across company files</a>.</p>"
+            }
+          ]
+        },
+        {
           "month": "November 2026",
           "id": "november-2026",
           "items": [

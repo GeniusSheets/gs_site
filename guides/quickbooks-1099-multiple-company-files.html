@@ -1,0 +1,131 @@
+---
+layout: default
+permalink: /guides/quickbooks-1099-multiple-company-files/
+title: "1099s Across Multiple QuickBooks Online Company Files"
+description: "QuickBooks Online runs 1099s one company file at a time. When to add vendor totals across files (only files that share an EIN), and how to do it in Excel or Google Sheets."
+image: /assets/images/hero/hero-screenshot.png
+faq:
+  - q: "Can QuickBooks Online combine 1099 totals across company files?"
+    a: "No. Each QuickBooks Online company file runs its own 1099 flow, even when several files share an EIN. If your files report 1099s under one EIN, you add each vendor's totals across those files outside QuickBooks."
+  - q: "Should I always add a vendor's payments across all my company files?"
+    a: "No. A 1099 comes from a payer, identified by its EIN, and the filing threshold applies to what that payer paid the vendor in the year. Only add across files that report 1099s under the same EIN. Files with their own EINs are checked on their own. Your tax preparer can tell you which of your files file together."
+  - q: "Which files report 1099s under the same EIN?"
+    a: "Common cases are a grantor trust or a disregarded single-member LLC that reports under its owner's taxpayer ID. A file can do this even if QuickBooks stores a different EIN for it. Ask your preparer which of your files file together."
+  - q: "Does GeniusSheets add 1099 totals across company files?"
+    a: "No. The GeniusSheets 1099 screen checks each company file on its own and never adds amounts across files. It lists every file's vendors in one table, and an \"Also paid in\" column shows vendors with the same name in other selected files, so you can add the totals for files that share an EIN."
+  - q: "Are card payments included in the totals?"
+    a: "No. Payments from a credit card account, or from a bank-type account you mark as a card, are flagged Likely 1099-K and left out of the reportable total, because card and payment-app payments are generally reported on a 1099-K by the payment company."
+---
+
+<!-- Breadcrumb -->
+<nav class="guide-breadcrumb" aria-label="Breadcrumb">
+  <div class="container">
+    <ol>
+      <li><a href="{{ '/' | relative_url }}">Home</a></li>
+      <li><a href="{{ '/guides/' | relative_url }}">Guides</a></li>
+      <li><span>1099s across QuickBooks company files</span></li>
+    </ol>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="page-hero">
+  <div class="container">
+    <h1>1099s across multiple QuickBooks Online company files</h1>
+    <p class="page-subtitle">QuickBooks Online runs 1099s one company file at a time. Here is when you need to add vendor totals across files, and how to do it.</p>
+  </div>
+</section>
+
+<!-- Body -->
+<section class="guide-body">
+  <div class="container">
+    <div class="guide-content">
+      <p class="guide-lede">Usually you don't need to add anything across files. You do when several of your files report 1099s under the same EIN, and QuickBooks can't do that part for you.</p>
+
+      <h2>Do you need to add 1099 totals across company files?</h2>
+      <p>A 1099 comes from a <em>payer</em>, identified by its EIN (taxpayer ID). The filing threshold applies to what that payer paid each vendor in the year. If each of your company files files its own 1099s under its own EIN, check each file on its own.</p>
+      <p>You do need to add them up when several files report 1099s under the same EIN. For example, a grantor trust or a disregarded single-member LLC may report under its owner's taxpayer ID (<a href="https://www.irs.gov/instructions/i1099gi" rel="noopener">IRS General Instructions for Certain Information Returns, Part K</a>). A file can do this even if QuickBooks stores a different EIN for it. Your tax preparer can tell you which of your files file together.</p>
+
+      <h2>Why QuickBooks Online can't do it for you</h2>
+      <p>Each QuickBooks Online company file runs its own 1099 flow, even when files share an EIN. On the QuickBooks community, the suggested workaround is to export each file and add the totals in Excel (<a href="https://quickbooks.intuit.com/learn-support/en-us/other-questions/need-to-file-a-1099-nec-but-i-have-2-different-accounts-for-2/00/1597929" rel="noopener">community thread, January 2026</a>). On an older thread, the answers are to file from each company file in turn, or, where the companies share one EIN, to merge the books with a consolidation app (<a href="https://quickbooks.intuit.com/community/reports-and-accounting-5/1099s-one-vendor-multiple-qbo-companies-41315" rel="noopener">community thread, December 2021 to January 2022</a>).</p>
+
+      <h2>Why it matters</h2>
+      <p>Suppose two files share an EIN and the 2026 1099-NEC threshold is $2,000.</p>
+      <ul>
+        <li><strong>Trust One</strong> paid Acme Repairs $1,500: under the threshold in that file.</li>
+        <li><strong>Trust Two</strong> paid Acme Repairs $1,000: under the threshold in that file.</li>
+        <li><strong>Same EIN, combined:</strong> $2,500, so that EIN owes Acme Repairs a 1099.</li>
+      </ul>
+      <p>Neither file reaches the threshold on its own, so a per-file check misses this 1099.</p>
+
+      <h2>How to combine them with the GeniusSheets 1099 screen</h2>
+      <ol>
+        <li><strong>Run the 1099 screen on every file that shares the EIN, in one pull.</strong> In the add-in, select those company files and the tax year. The <strong>Vendors</strong> sheet lists every 1099-tracked vendor with payments, from every selected file, in one table with a <strong>Company file</strong> column. Vendors not marked for 1099 tracking are listed only in some cases (see the limits below).</li>
+        <li><strong>Find vendors that appear in more than one file.</strong> The <strong>Also paid in</strong> column lists the other selected files with a vendor of the same name. It ignores case, spaces and punctuation. If both vendors have a TIN and the last 4 digits differ, they are never shown as a match. It adds nothing up.</li>
+        <li><strong>Filter the Vendors table to the files that share the EIN,</strong> using the Company file filter.</li>
+        <li><strong>Add each vendor's Reportable amount across those files.</strong> Insert a PivotTable from the Vendors table, with Vendor in Rows and Reportable as a Sum in Values. If a vendor's name differs between files ("Acme Repairs LLC" and "Acme Repairs"), add those rows together yourself, after checking the TIN in QuickBooks. Inactive vendors are shown as "Name (inactive)", so they get their own row: add those to the vendor's other row too.</li>
+        <li><strong>Compare each combined total with the threshold in the sheet's header.</strong> A vendor at or over it needs one 1099 from that EIN, covering all the files. The <strong>Detail</strong> sheet lists the payments behind each total, with the company file on each line.</li>
+      </ol>
+      <p>Card payments, flagged Likely 1099-K, are already left out of Reportable in each file. Don't add them back.</p>
+
+      <h2>Limits to check by hand</h2>
+      <ul>
+        <li><strong>Vendors not marked for 1099 tracking.</strong> A vendor that isn't marked "Track payments for 1099" in QuickBooks is listed only in files where its non-card payments reach the threshold on their own. In the example above, if Acme Repairs weren't marked, it wouldn't appear in either file. For files that share an EIN, check unmarked vendors in QuickBooks, or mark them for 1099 tracking and run the screen again.</li>
+        <li><strong>Vendor matching is a hint.</strong> QuickBooks usually shares only the last 4 digits of a vendor's TIN, and each file has its own vendor list. Two vendors with the same name might be different people, and the same vendor might have a different name in each file. Confirm the TIN before you combine.</li>
+        <li><strong>Filing.</strong> QuickBooks files 1099s one company file at a time. Ask your preparer how to file a 1099 that covers several files.</li>
+        <li><strong>Royalties and attorney payments</strong> aren't split out yet. Check those payees separately.</li>
+      </ul>
+
+      <div class="guide-callout">
+        <p>The GeniusSheets 1099 screen is a prep and review aid, not tax advice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <div class="guide-faq">
+      <h2>Frequently asked questions</h2>
+      <div class="faq-list">
+        {% for item in page.faq %}
+        <div class="faq-item">
+          <button class="faq-question">{{ item.q }}<span class="faq-icon">+</span></button>
+          <div class="faq-answer"><p>{{ item.a }}</p></div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Related -->
+<section class="guide-related">
+  <div class="container">
+    <h2>Related guides</h2>
+    <div class="related-grid">
+      <a href="{{ '/guides/quickbooks-online-multi-entity-consolidation-excel' | relative_url }}" class="related-card">
+        <h3>QuickBooks Online consolidation in Excel</h3>
+        <p>QBO is one company per subscription. Keep your Excel model live across every entity.</p>
+      </a>
+      <a href="{{ '/guides/family-office-holdco-reporting-quickbooks-xero' | relative_url }}" class="related-card">
+        <h3>Family office &amp; holdco reporting</h3>
+        <p>Keep the family book or group pack live across 10 to 50+ entities on QBO and Xero.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="guide-cta">
+  <div class="container">
+    <h2>Your first report, set up free</h2>
+    <p>Every free trial includes one report set up by our team. Show us how you build it on a 30-minute screen share, and we rebuild it in your own workbook, connected to every QuickBooks Online file.</p>
+    <div class="guide-cta-actions">
+      <a href="{{ '/#setup' | relative_url }}" class="btn btn-primary btn-lg">Set Up My First Report</a>
+      <a href="{{ '/contact' | relative_url }}" class="btn btn-outline btn-lg">Book a demo</a>
+    </div>
+    <a href="mailto:info@geniussheets.us" class="guide-cta-email">info@geniussheets.us</a>
+  </div>
+</section>

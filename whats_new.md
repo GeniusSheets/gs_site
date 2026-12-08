@@ -8,6 +8,13 @@ Missing something or want detail on a specific release? Email info@geniussheets.
 
 ## 2026
 
+### December 2026
+
+#### 1099 screen across company files
+Platforms: Excel, Google Sheets
+
+The 1099 report is now a 1099 screen that checks several QuickBooks company files in one pull. Pick the files and the tax year. Each file is checked on its own, and nothing is added across files. Payments from a credit card account, or from an account you mark as a card, are flagged Likely 1099-K and left out of the reportable total. Inactive vendors are included, and the threshold follows the tax year ($2,000 for 2026 payments, $600 for 2025). Vendors not marked for 1099 tracking in QuickBooks are listed for review when their non-card payments reach the threshold. Results come in three sheets: one row per company file, every vendor with its status and the reasons it needs review, and every payment behind each total. If several of your files report 1099s under one EIN, an "Also paid in" column shows vendors that appear in other files. [How it works](https://app.geniussheets.com/faq#vendor-reports). [1099s across company files](https://geniussheets.us/guides/quickbooks-1099-multiple-company-files/).
+
 ### November 2026
 
 #### Xero in Excel, open to every account

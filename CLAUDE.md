@@ -1,6 +1,6 @@
 # Genius Sheets marketing website
 
-Shared instructions live in [AGENTS.md](AGENTS.md). Start there.
+@AGENTS.md
 
 ## Claude Code
 

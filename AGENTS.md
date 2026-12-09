@@ -17,7 +17,7 @@ bundle exec jekyll clean                # Remove generated files
 
 **Layout system:** Single layout (`_layouts/default.html`) with `_includes/header.html` and `_includes/footer.html`. All pages use front matter to set `layout: default`.
 
-**Pages:** `index.html`, `pricing.html`, `services.html`, `contact.html`, `quickstart.html`, `whats-new.html` — all at the root level.
+**Pages:** one `.html` file per page at the repo root (e.g. `index.html`, `pricing.html`, `contact.html`, `whats-new.html`).
 
 **Release log:** `whats_new.md` at the repo root is the canonical changelog (month-grouped Markdown). `whats-new.html` renders parsed data from `_data/whats_new.json`. After editing the Markdown, run `npm run sync-whats-new` in `gs_web/`. See `_data/README-whats_new.md`.
 
@@ -34,12 +34,11 @@ bundle exec jekyll clean                # Remove generated files
 - Brand primary color: `#083c2f` (dark green), accent: `#c9f269` (lime), defined in `_variables.scss`
 - Font: Inter (loaded via Google Fonts in `default.html`)
 - New page styles go in a new `_sass/_pagename.scss` partial, imported in `assets/css/main.scss`
-- Contact form and CTA buttons currently use placeholder `#` links (no backend wired up)
+- The contact form posts to Formspree (`formspree_id` in `_config.yml`); some CTAs in `index.html` still use `#` links
 - Never use em-dashes (`—`, `&mdash;`, `&#8212;`) in website copy. Use commas, colons, parentheses, or split into separate sentences instead.
 
 ## Review focus
 
 - Correctness and regressions
 - Security (authz, injection, secret leakage)
-- Missing tests for behavior changes
 - Content integrity: no invented customers, quotes, logos, or metrics

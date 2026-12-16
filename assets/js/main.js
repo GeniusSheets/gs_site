@@ -98,7 +98,12 @@ document.addEventListener('DOMContentLoaded', function () {
       if (!link) return;
       decorateAppLink(link);
       if (type !== 'click') return;
-      if (link.dataset.cta === 'signup') {
+      if (link.dataset.cta === 'scan') {
+        track('scan_start_click', {
+          cta_location: link.dataset.ctaLocation || 'unknown',
+          page: window.location.pathname,
+        });
+      } else if (link.dataset.cta === 'signup') {
         track('signup_click', {
           cta_location: link.dataset.ctaLocation || 'unknown',
           page: window.location.pathname,

@@ -1,0 +1,60 @@
+// Books health scan front door (index.html #setup, behind site.health_scan_live).
+.scan-intro {
+  text-align: center;
+  margin-bottom: 40px;
+
+  .section-subtitle {
+    margin-bottom: 24px;
+  }
+
+  .scan-eyebrow {
+    color: $primary;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+  }
+
+  .scan-note {
+    color: $text-light;
+    font-size: 0.9rem;
+    margin-top: 12px;
+  }
+}
+
+.scan-checks,
+.scan-trust,
+.scan-firms {
+  background: $bg-light;
+  border: 1px solid $border;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+
+  h3 {
+    margin: 0 0 8px;
+    color: $primary;
+  }
+
+  ul {
+    margin: 0 0 12px;
+    padding-left: 20px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  code {
+    word-break: break-all;
+  }
+}
+
+.scan-next {
+  margin-top: 48px;
+}

@@ -10,6 +10,11 @@ Missing something or want detail on a specific release? Email info@geniussheets.
 
 ### December 2026
 
+#### Start in Excel before connecting your books
+Platforms: Excel, Web dashboard
+
+New to GeniusSheets in Excel? The add-in now opens on a short overview with a Start free trial button instead of a bare sign-in form. If you open a workbook someone shared with you that uses GeniusSheets formulas, the add-in explains what it is and how to get access. You can also sign in to the add-in before you've connected a company: it shows a Connect your books step, opens the dashboard so you can connect QuickBooks Online or Xero, and carries on by itself once the connection is done. On the web dashboard, a new account with no companies now sees connecting a company as the first step.
+
 #### 1099 screen across company files
 Platforms: Excel, Google Sheets
 

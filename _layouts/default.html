@@ -27,6 +27,22 @@
       capture_pageview: true,
       autocapture: true,
       session_recording: { maskAllInputs: true },
+      // Outlook SafeLinks scans emailed links in a headless browser and leaves
+      // this promise rejection behind. It isn't a site error, so drop it.
+      before_send: function (event) {
+        try {
+          if (event && event.event === '$exception') {
+            var p = event.properties || {};
+            var texts = [].concat(p.$exception_message, p.$exception_values);
+            (p.$exception_list || []).forEach(function (x) { if (x) texts.push(x.value); });
+            var noise = /Object Not Found Matching Id:\d+, MethodName:\w+, ParamCount:\d+/;
+            for (var i = 0; i < texts.length; i++) {
+              if (typeof texts[i] === 'string' && noise.test(texts[i])) return null;
+            }
+          }
+        } catch (e) {}
+        return event;
+      },
       loaded: function (ph) { ph.register({ app_source: 'site' }); }
     });
   </script>

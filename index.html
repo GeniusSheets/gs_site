@@ -348,8 +348,42 @@ image: /assets/images/hero/hero-screenshot.png
 <!-- Free Report Setup -->
 <section class="contact-section" id="setup">
   <div class="container">
+{% if site.health_scan_live %}
+    <!-- DRAFT: books health scan front door. Shown only when health_scan_live is true in _config.yml. -->
+    <div class="scan-intro">
+      <p class="scan-eyebrow">Free books health report</p>
+      <h2 class="section-title">See how healthy your books are, across every entity</h2>
+      <p class="section-subtitle">Connect your QuickBooks Online books and get a scored, multi-entity health report with the fixes ranked by what to do first. It is free, and connecting takes a few clicks.</p>
+      <a href="{{ site.app_url }}/signup?utm_content=health-scan" class="btn btn-primary btn-lg" data-cta="scan" data-cta-location="setup">Get My Free Books Health Report</a>
+      <p class="scan-note">No credit card. Your report arrives in your dashboard and by email once your books finish syncing.</p>
+    </div>
+
+    <div class="scan-checks">
+      <h3>What the scan checks</h3>
+      <ul>
+        <li><strong>Bookkeeping hygiene, entity by entity.</strong> Uncategorized transactions, Opening Balance Equity, stale Undeposited Funds, unapplied customer and vendor credits, and balance sheets that do not balance.</li>
+        <li><strong>Consistency across entities.</strong> Charts of accounts that do not line up, and intercompany balances that do not net to zero.</li>
+        <li><strong>Cash and activity.</strong> Negative or low cash, months with a net loss, and books that have gone quiet or stopped syncing.</li>
+      </ul>
+      <p>Every finding shows the accounts and amounts behind it, so you can check our work.</p>
+    </div>
+
+    <div class="scan-trust">
+      <h3>GeniusSheets only reads your books</h3>
+      <p>We never create, edit or delete anything in QuickBooks. QuickBooks asks you to approve accounting access when you connect, and we use it only to read. You can disconnect at any time from your dashboard.</p>
+    </div>
+
+    <div class="scan-firms">
+      <h3>Accounting firm or fractional CFO?</h3>
+      <p>Send your clients this link: <code>https://geniussheets.us/?utm_source=firm&amp;utm_campaign=your-firm-name#setup</code>. Each client connects their own books and gets their own private report.</p>
+    </div>
+
+    <h2 class="section-title scan-next">Then get your first report set up, free</h2>
+    <p class="section-subtitle">Once you have your score, tell us about the report you dread preparing each month. On a 30-minute screen share you show us how you build it today, and we rebuild it in your workbook, connected to your books, in your layout. One report per trial, no credit card.</p>
+{% else %}
     <h2 class="section-title">Your First Report, Set Up Free</h2>
     <p class="section-subtitle">Every free trial includes one report set up by our team. Tell us about the report you dread preparing each month. On a 30-minute screen share you show us how you build it today, and we rebuild it in your workbook, connected to your QuickBooks and Xero books, in your layout. From then on it fills itself, and your job is the review. One report per trial, no credit card.</p>
+{% endif %}
     {% if site.formspree_id and site.formspree_id != "" %}
     <form class="contact-form" id="contact-form" action="https://formspree.io/f/{{ site.formspree_id }}" method="POST" data-event="report_setup_request" data-success="Thanks. We'll reply within one business day to book your walkthrough. If you haven't yet, start your free trial at app.geniussheets.com/signup.">
       <div class="form-row">

@@ -61,3 +61,7 @@ exclude:
   - CLAUDE.md
   - GEMINI.md
   - REVIEW.md
+
+# Books health scan front door (index.html #setup). Keep false until the scan is live
+# end to end (connect, scan, report page, email). See the PR description for the gates.
+health_scan_live: false
